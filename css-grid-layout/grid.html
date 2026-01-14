@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box1,
+        .box4,
+        .box5 {
+            background-color: aqua;
+        }
+
+        .box2,
+        .box3 {
+            background-color: yellow;
+        }
+
+        .container {
+            display: grid;
+            /* display: inline-grid; */
+            /* Giá trị mặt định */
+            /* grid-template-columns: auto;
+            grid-template-rows: auto; */
+            /* cột thứ 1 rộng 150 cột 2 là 20 */
+            /* grid-template-columns: 150px 20px; */
+            /* chàng thứ nhất cao 40 hàng 2 cao 100px */
+            /* grid-template-rows: 40px 100px; */
+
+
+            /* đơn vị có thể dùng đơn vị tuyệt đối (px) và tương đối (rem, em, %) hoặc calc()*/
+            /* grid-template-columns: 100px calc(100% - 100px);
+            grid-template-rows: 50px 100px 80px; */
+
+
+            /* gap là khoảng hở giữa các dòng và cột */
+            /* grid-column-gap: 20px;
+            grid-row-gap: 10px; */
+
+
+            /* viết tắt gap cho row và column*/
+            /* gap: 15px 30px; */
+
+
+            /* trong trường hợp chia cột hoặc dòng có nhiều giá trị lặp lại */
+            /* grid-template-columns: 100px repeat(3, 50px);
+            grid-template-rows: 50px repeat(4, 20px); */
+
+
+            /* chia theo trọng số chiếm bao nhiêu phần */
+            /* Grid cũng giới thiệu một đơn vị mới,
+            gọi là phân số fr. Mỗi frđơn vị phân bổ một phần không gian có sẵn. Ví dụ,
+            nếu hai phần tử được đặt lần lượt là 1frvà 3fr,
+            không gian sẽ được chia thành 4 phần bằng nhau;
+            phần tử đầu tiên chiếm 1/4 và phần tử thứ hai chiếm 3/4 không gian còn lại. */
+            /* grid-template-columns: 1fr 2fr;
+            grid-template-rows: 1fr 2fr 4fr; */
+
+
+            /* giá trị auto */
+            /* lưu ý không sử dụng auto cho dòng bởi vì không chiếm hết chiều cao, nó sẽ chiếm vừa nội dung */
+            /* grid-template-columns: 100px auto; */
+
+
+            /* sử dụng giá trị min,max */
+            /* giá trị thứ nhất khi trình duyệt co nhỏ lại sẽ tới mức 100px và dừng lại không co nữa*/
+            /* giá trị thứ hai nếu trình duyệt giãn ra đủ chỗ chứa thì cột sẽ giãn ra tới 150px và dừng lại không giãn nữa */
+            /* grid-template-columns: minmax(100px, 150px) minmax(80px, 100px);
+            grid-template-rows: repeat(2, minmax(50px, 80px)); */
+
+
+            /* chỉ định chiều cao dòng mặc định (tất cả row không được chỉ rõ chiều cao sẽ tuân theo chiều cao mặc định này) */
+            /* grid-auto-rows: 50px; */
+
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box1">Box 1</div>
+        <div class="box2">Box 2</div>
+        <div class="box3">Box 3</div>
+        <div class="box4">Box 4</div>
+        <div class="box5">Box 5</div>
+    </div>
+</body>
+
+</html>

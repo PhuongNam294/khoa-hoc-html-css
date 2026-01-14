@@ -1,0 +1,16 @@
+#doanvan1 {
+    color: brown;
+}
+
+/* lỗi vì đặt tên chứa số */
+#1doanvan1 {
+    color: aquamarine;
+}
+
+.demo {
+    color: rgb(236, 211, 68);
+}
+
+.demo2 {
+    font-size: 30px;
+}

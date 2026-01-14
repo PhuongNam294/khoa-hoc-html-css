@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            background: lightblue;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        /* 1️⃣ width: CỨNG
+   - Luôn = 200px
+   - Thu nhỏ màn hình → TRÀN */
+        .width-box {
+            width: 200px;
+        }
+
+        /* 2️⃣ max-width: GIỚI HẠN TRÊN
+   - Rộng tối đa 200px
+   - Màn hình nhỏ → CO LẠI */
+        .max-box {
+            max-width: 200px;
+        }
+
+        /* 3️⃣ min-width: GIỚI HẠN DƯỚI
+   - Rộng ít nhất 200px
+   - Màn hình nhỏ → KHÔNG CO, TRÀN */
+        .wrapper {
+            width: 50px;
+            border: 2px solid red;
+        }
+
+        .min-box {
+            min-width: 200px;
+            background: lightblue;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box width-box">width: 200px</div>
+    <div class="box max-box">max-width: 200px</div>
+    <div class="wrapper">
+        <div class="min-box">min-width: 200px</div>
+    </div>
+
+
+
+</body>
+
+</html>
+
+<!-- Nếu set width=200px bắt buộc phải 200 -->
+<!-- Nếu set max-width=200px tối đa 200 nhỏ hơn thì vẫn bình thường -> thu nhỏ màn hình kích thước sẽ co lại -->
+<!-- Nếu set min-width=200px thì không được nhỏ hơn 200 đó nếu lơn hơn thì vẫn được -> thu nhỏ màn hình kích thước không co lại  -->

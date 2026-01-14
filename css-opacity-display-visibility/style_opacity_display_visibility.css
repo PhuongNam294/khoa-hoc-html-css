@@ -1,0 +1,35 @@
+body {
+    background-image: url(/images/girl.png);
+}
+
+h1 {
+    opacity: 0%;
+}
+
+h2 {
+    display: none;
+}
+
+h3 {
+    visibility: hidden;
+}
+
+span {
+    visibility: visible;
+}
+
+img {
+    transition: 1.5s;
+}
+
+input:checked~img {
+    /* Biến mất khỏi giao diện */
+    /* display: none; */
+
+    /* Biến khỏi giao diện nhưng chiếm vị trí và ko tương tác */
+    /* visibility: hidden; */
+
+    /* Làm mờ đi và không tương tác được*/
+    opacity: 0;
+    visibility: hidden;
+}

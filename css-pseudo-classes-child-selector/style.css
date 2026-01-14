@@ -1,0 +1,42 @@
+/* p:first-child {
+    color: red;
+    font-size: 30px;
+} */
+
+/* p:last-child {
+    color: blue;
+    font-size: 30px;
+} */
+
+p:nth-child(odd) {
+    color: orange;
+    font-size: 30px;
+}
+
+/* p:nth-child(odd) {
+    color: orange;
+    font-size: 30px;
+} */
+
+/* p:nth-child(even) {
+    color: orange;
+    font-size: 30px;
+} */
+
+/* p:nth-child(2n+1) {
+    color: orange;
+    font-size: 30px;
+} */
+
+/* p:nth-last-child(3) {
+    color: red;
+    font-size: 20px;
+} */
+
+/* p:only-child {
+    color: aqua;
+} */
+
+/* p:nth-child(4) {
+    color: red;
+} */

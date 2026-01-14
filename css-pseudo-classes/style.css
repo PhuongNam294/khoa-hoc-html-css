@@ -1,0 +1,31 @@
+h1:active {
+    color: red;
+}
+
+.click-me:link {
+    color: orange;
+}
+
+.click-me:visited {
+    color: rgb(255, 0, 0);
+}
+
+.lop-gia:empty {
+    width: 100px;
+    height: 120px;
+    background-color: red;
+}
+
+.lop-gia {
+    width: 100px;
+    height: 120px;
+    background-color: rgb(76, 0, 255);
+}
+
+h2:target {
+    color: red;
+}
+
+#mo-bai:target {
+    color: orange;
+}

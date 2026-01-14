@@ -1,0 +1,35 @@
+div {
+    width: 150px;
+    height: 150px;
+    color: rgb(0, 255, 132);
+    background-color: red;
+    /* padding cho 4 hướng */
+    /* padding: 20px; */
+    /* padding phải */
+    padding-right: 20px;
+    /* padding trái */
+    padding-left: 10px;
+    /* padding trên */
+    /* padding-top: 10px;  */
+    /* padding dưới */
+    /* padding-bottom: 10px;  */
+    /* Trên dưới - trái phải */
+    /* padding: 10px 20px; */
+    /* Trên - trái phải - dưới */
+    /* padding: 10px 20px 10px; */
+    /* Trên - phải - dưới - trái */
+    /* padding: 10px 14px 10px 10px; */
+
+    /* ===================================Viền========================== */
+    /* border: 10px ridge yellow; */
+
+    /* border-width: 10px 15px 20px 25px;
+    border-style: dashed double solid dashed;
+    border-color: aqua orange purple pink; */
+
+    /* Trên trái - dưới phải / trên phải - dưới trái */
+    /* border-radius: 10px 20px; */
+
+    /* ===================================Margin======================== */
+
+}

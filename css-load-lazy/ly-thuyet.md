@@ -1,0 +1,1 @@
+loading: lazy → nếu ban đầu không đặt thuộc tính này cho ảnh thì khi web load sẽ render ra ảnh luôn còn nếu để thuộc tính này thì khi lướt gần tới ảnh thì ảnh mới render

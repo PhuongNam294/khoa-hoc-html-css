@@ -1,0 +1,65 @@
+/* *{} định dạng màu sắc, bố cục, font ,.. cho tất cả các thẻ trên file html */
+/* * {
+    background-color: antiquewhite;
+    color: blue;
+} */
+
+/* element.class: → vd: p.intro thì chọn tất cả thẻ p có class intro */
+/* h1.demo {
+    color: red;
+} */
+
+/* element, element: → vd: div, p chọn tất cả thẻ div, p */
+/* h1,
+p,
+.demo,
+h3,
+div {
+    color: orange;
+} */
+
+/* .class1.class2 → .name1.name2 chọn tất cả các thẻ đồng thời class name là name1 và name2 */
+/* .box.highlight {
+    color: red;
+} */
+
+/* element element → div p chọn tất cả thẻ p nằm trong div */
+/* div p {
+    background-color: aquamarine;
+}
+
+.loichuc p {
+    background-color: red;
+} */
+
+/* element > element → div > p chọn tất cả các thẻ p là con của div */
+div>p {
+    color: aqua;
+}
+
+.loichuc>p {
+    color: brown;
+}
+
+/* element + element  → h1 + h2 chọn thẻ h2 đầu tiên được đặt ngay sau phần tử h1  */
+/* h1+h2 {
+    color: red;
+}
+
+.demo+h3 {
+    color: aquamarine;
+}
+
+.demo.demo2+h3,
+p {
+    background-color: antiquewhite;
+} */
+
+/* element1~element2 → div~p chọn tất cả các thẻ p sau div */
+/* h1~h3 {
+    color: bisque;
+}
+
+div~div {
+    background-color: bisque;
+} */

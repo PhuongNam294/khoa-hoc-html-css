@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            width: 200px;
+            height: 200px;
+            background-image: url(./image.png);
+            border: 50px dotted red;
+            padding: 50px;
+            background-clip: content-box;
+        }
+
+        .text-hl {
+            color: aqua;
+        }
+
+        @supports(background-clip: text) or (-webkit-background-clip: text) {
+            .text-hl {
+                color: transparent;
+                /* CHo chữ trong suốt */
+                background-color: blue;
+                background-image: linear-gradient(red, yellow);
+                background-clip: text;
+                -webkit-background-clip: text;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box"></div>
+    <h1>Lập Trình <span class="text-hl">Cơ Bản</span></h1>
+</body>
+
+</html>

@@ -1,0 +1,19 @@
+* {
+    color: red;
+}
+
+h1 {
+    color: blue;
+}
+
+.title {
+    color: aqua;
+}
+
+#title-one {
+    color: brown;
+}
+
+.title-improtant {
+    color: blanchedalmond !important;
+}

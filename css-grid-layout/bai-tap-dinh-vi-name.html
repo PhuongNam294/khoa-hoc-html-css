@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box1 {
+            background-color: rgb(31, 109, 83);
+            grid-area: box1;
+
+        }
+
+        .box2 {
+            background-color: rgb(102, 204, 226);
+            grid-area: box2;
+        }
+
+        .box3 {
+            background-color: rgb(218, 151, 162);
+            grid-area: box3;
+        }
+
+        .box4 {
+            background-color: rgb(201, 124, 69);
+            grid-area: box4;
+        }
+
+        .box5 {
+            background-color: rgb(6, 59, 51);
+            grid-area: box5;
+        }
+
+        .box6 {
+            background-color: rgb(82, 79, 79);
+            grid-area: box6;
+        }
+
+        .box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(5, 100px);
+            grid-template-rows: repeat(3, 100px);
+            grid-template-areas:
+                "box1 box1 box2 box2 box2"
+                "box1 box1 box4 box4 box5"
+                "box3 box3 box4 box4 box6";
+            gap: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box box1">Item 1</div>
+        <div class="box box2">Item 2</div>
+        <div class="box box3">Item 3</div>
+        <div class="box box4">Item 4</div>
+        <div class="box box5">Item 5</div>
+        <div class="box box6">Item 6</div>
+    </div>
+</body>
+
+</html>

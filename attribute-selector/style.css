@@ -1,0 +1,29 @@
+/* a[target="_blank"] {
+    color: red;
+}
+
+p[href] {
+    color: blue;
+} */
+
+
+/* [title~="tuhoc.cc"] {
+    color: red;
+} */
+
+/* [title*="tuhoc.cc"] {
+    color: orange;
+}
+
+[title |="pic so 2"] {
+    color: aqua;
+} */
+
+/* [title ^="pic"] {
+    color: red;
+} */
+
+[title $="3"],
+[title $="u"] {
+    color: red;
+}

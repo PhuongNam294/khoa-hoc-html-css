@@ -1,0 +1,63 @@
+* {
+    background-color: #fafafa;
+    font-size: "Poppins", sans-serif;
+    padding: 10px;
+}
+
+h1 {
+    text-align: center;
+    color: blue;
+    font-size: 32px;
+}
+
+header>.intro {
+    color: rgb(74, 212, 166);
+    font-style: italic;
+}
+
+.article.featured {
+    background-color: yellow;
+    border-radius: 8px;
+    font-weight: bold;
+
+}
+
+.article p {
+    color: #666;
+    line-height: 10px;
+}
+
+h2+p {
+    color: green;
+    font-weight: 900;
+}
+
+.sidebar>ul li {
+    background-color: #e6f7ff;
+    line-height: 10px;
+}
+
+.sidebar .intro {
+    text-align: center;
+    color: purple;
+}
+
+h4+p {
+    color: red;
+}
+
+.note span {
+    text-transform: uppercase;
+    color: blue;
+}
+
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+footer>.thanks {
+    color: rgb(0, 255, 179);
+}

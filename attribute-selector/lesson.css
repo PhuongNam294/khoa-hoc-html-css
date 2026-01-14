@@ -1,0 +1,27 @@
+a[href] {
+    color: red;
+}
+
+a[target="_blank"] {
+    color: blue;
+}
+
+p[title~="img"] {
+    color: orange;
+}
+
+p[title*="pic"] {
+    color: aquamarine;
+}
+
+div[title|="picture"] {
+    color: chartreuse;
+}
+
+p[title^="container"] {
+    background-color: burlywood;
+}
+
+img[title$="1"] {
+    border: 3px solid blue;
+}

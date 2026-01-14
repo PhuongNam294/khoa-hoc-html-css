@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Thực hành Attribute Selectors</title>
+    <link rel="stylesheet" href="lesson.css">
+</head>
+
+<body>
+
+    <h1>Thực hành Attribute Selectors trong CSS</h1>
+
+    <!-- [attribute] -->
+    <a href="https://google.com">Google</a>
+    <a>Facebook (không có href)</a>
+
+    <!-- [attribute=value] -->
+    <a target="_blank">Mở trong tab mới</a>
+    <a target="_self">Mở trong cùng tab</a>
+
+    <!-- [attribute~=value] -->
+    <p title="img nature">Hình phong cảnh</p>
+    <p title="imga nature">Không chọn</p>
+
+    <!-- [attribute*=value] -->
+    <p title="my_picture">Có chứa "pic"</p>
+    <p title="topic">Cũng chứa "pic"</p>
+
+    <!-- [attribute|=value] -->
+    <div title="picture-123">div 2 (đúng)</div>
+    <div title="picture abc">div 3 (sai)</div>
+
+    <!-- [attribute^=value] -->
+    <p title="containersdasd">Bắt đầu bằng "container"</p>
+    <p title="container-gallery">Cũng bắt đầu bằng "pic"</p>
+
+    <!-- [attribute$=value] -->
+    <img src="https://cdn2.fptshop.com.vn/unsafe/Uploads/images/tin-tuc/176879/Originals/anh-rose%20(1).jpg"
+        title="ảnh số 1" width="100">
+    <img src="https://cdn2.fptshop.com.vn/unsafe/Uploads/images/tin-tuc/176879/Originals/anh-rose%20(1).jpg"
+        title="ảnh số 2" width="100">
+    <img src="https://cdn2.fptshop.com.vn/unsafe/Uploads/images/tin-tuc/176879/Originals/anh-rose%20(1).jpg"
+        title="ảnh số 3" width="100">
+
+</body>
+
+</html>

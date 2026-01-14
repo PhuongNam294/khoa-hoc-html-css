@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box1,
+        .box4,
+        .box5 {
+            background-color: aqua;
+        }
+
+        .box2,
+        .box3 {
+            background-color: yellow;
+        }
+
+        .box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(2, 150px);
+            grid-template-rows: repeat(3, 100px);
+            background-color: red;
+            height: 100vh;
+            /* align-items: stretch;
+            align-items: center;
+            align-items: start;
+            align-items: end; */
+
+            justify-items: center;
+            justify-items: start;
+            justify-items: end;
+            justify-items:stretch;
+        }
+
+        /*(align-items căn chỉnh nội dung bên trong phần tử con theo trục dọc) Mặc định là stretch nếu khác giá trị này thì chiều cao của phần tử sẽ chiếm bằng với nội dung nó chứa */
+        /*(justify-items căn chỉnh nội dung bên trong phần tử con theo trục ngang) Mặc định là stretch nếu khác giá trị này thì chiều rộng của phần tử sẽ chiếm bằng với nội dung nó chứa */
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box box1">Item1</div>
+        <div class="box box2">Item2</div>
+        <div class="box box3">Item3</div>
+        <div class="box box4">Item4</div>
+        <div class="box box5">Item5</div>
+    </div>
+</body>
+
+</html>
